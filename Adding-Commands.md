@@ -1,5 +1,3 @@
-# Adding Commands
-
 All `rtm-cli` commands are automatically parsed from the files in the `/src/cmd/` directory in the source code.  Each JavaScript file is a Node module that corresponds to a single command and exports a number of properties that are used to build the command.
 
 ## Required Module Exports

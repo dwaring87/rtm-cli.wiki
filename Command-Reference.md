@@ -479,3 +479,9 @@ Examples:
 > uncomp 1
 > uncomp 15 8
 ```
+
+
+### Display RTM User Information: `whoami`
+
+This command will display the cached RTM User information that is present in the 
+current configuration file.

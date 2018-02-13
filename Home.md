@@ -2,7 +2,7 @@
 
 For more detailed usage information, refer to the:
 
-- [**Command Reference**](./Command-Reference) - Full usage information on all built-in commands
+- [**Command Reference**](./Command-Reference) - Full usage information on all built-in options and commands
 
 - [**Configuration Reference**](./Configuration-Reference) - Full information on customization and configuration
 

@@ -1,5 +1,29 @@
 The following modules located in the `/src/utils/` directory may be useful in the `action` function when executing the command.
 
+When creating an external plugin command, these utility functions can be imported via the `rtm-cli` module.
+
+Example:
+```javascript
+const rtm = require('rtm-cli');
+
+// Start a log spinner
+rtm.log.spinner.start("Getting User...");
+
+// Get RTM User info
+rtm.config.user(function(user) {
+  
+  // Stop the spinner
+  rtm.log.spinner.stop();
+
+  // Print the RTM User
+  console.log(user);
+
+});
+```
+
+
+## Available Utility Functions
+
 - **config** - get the user configuration (the default configuration properties or those overridden by the user configuration file or a configuration file provided as a CLI option)
   - **config.client** - The RTM client information
   - **config.config** - The entire configuration

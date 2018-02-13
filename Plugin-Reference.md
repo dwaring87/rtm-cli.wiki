@@ -10,16 +10,20 @@ table in the [Configuration Reference](./Configuration-Reference).  This propert
 can contain individual plugin locations or additional directories that contain 
 multiple plugins.
 
+
 ## Installing Plugins
 
 ### Manual Install
 
 You can manually download the plugin from its source (such as GitHub) and place the 
-plugin in the default plugin location, which is `$HOME/.rtm.plugins/`.  Optionally, 
-you can put the plugin in a different location and reference its location in the 
-`plugins` property of your configuration file.
+plugin in the default plugin location (`$HOME/.rtm.plugins/`).  
+
+Optionally, you can put the plugin in a different location and reference its location 
+in the `plugins` property of your configuration file.
 
 ### NPM Download
+
+
 
 ### GitHub Download
 

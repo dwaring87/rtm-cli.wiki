@@ -1,4 +1,4 @@
-### [Project Wiki](./)
+## [Project Wiki](./)
 
 ### Usage
 - [Commands](./Command-Reference)

@@ -30,4 +30,7 @@ commands.  By packaging your command as a Node module, users can easily install 
 
 - [**Utility Functions**](./Utility-Functions) - documentation on the available utility functions provided by the `rtm-cli` module
 
+- [**RTM API Documentation](https://dwaring87.github.io/rtm-api/) - internally, RTM CLI uses the `rtm-api` package for 
+making and handling API requests to the RTM API Server.  View the [RTM API Documentation](https://dwaring87.github.io/rtm-api/) for more information and the [RTM API Wiki](https://github.com/dwaring87/rtm-api/wiki) for example usages.
+
 - [**Plugin Example**](https://github.com/dwaring87/rtm-cli-plugin-example) - An example plugin containing two commands and packaged as a Node module.

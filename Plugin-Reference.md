@@ -23,7 +23,41 @@ in the `plugins` property of your configuration file.
 
 ### NPM Download
 
+If the plugin is available via `npm`, you can use `npm` to download the package into 
+your plugins directory (`$HOME/.rtm.plugins/`):
+
+```shell
+$ cd ~/.rtm.plugins/
+$ npm pack rtm-cli-plugin-example
+$ tar -xvzf rtm-cli-plugin-example-*.tgz
+$ mv package/ rtm-cli-plugin-example
+$ rm rtm-cli-plugin-example-*.tgz
+```
+
+If the plugin has any dependencies, they can be installed using `npm`:
+
+```shell
+$ cd rtm-cli-plugin-example
+$ npm install
+```
 
 
 ### GitHub Download
 
+If the plugin is available on GitHub, you can download the repository archive 
+and install the plugin into your plugins directory (`$HOME/.rtm.plugins/`):
+
+```shell
+$ cd ~/.rtm.plugins/
+$ curl -L https://github.com/dwaring87/rtm-cli-plugin-example/archive/master.zip > master.zip
+$ unzip master.zip
+$ mv rtm-cli-plugin-example-master/ rtm-cli-plugin-example
+$ rm master.zip
+```
+
+If the plugin has any dependencies, they can be installed using `npm`:
+
+```shell
+$ cd rtm-cli-plugin-example
+$ npm install
+```

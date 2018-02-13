@@ -6,7 +6,7 @@ For more detailed usage information, refer to the:
 
 - [**Configuration Reference**](./Configuration-Reference) - Full information on customization and configuration
 
-- [**Plugin Reference**](./Plugin Reference) - Full documentation on installing and using third-party plugins, which add additional commands to RTM CLI.
+- [**Plugin Reference**](./Plugin-Reference) - Full documentation on installing and using third-party plugins, which add additional commands to RTM CLI.
 
 
 ## Creating Commands

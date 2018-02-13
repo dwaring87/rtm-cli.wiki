@@ -4,7 +4,8 @@ but can be changed using the `--config` option.
 
 For convenience, if you want to separate the storage of your account credentials
 and the RTM configuration properties, the `$HOME/.rtm.config.json` file will
-be read and parsed in addition to the `$HOME/.rtm.json` file, if present.
+be read and parsed in addition to the `$HOME/.rtm.json` file, if present.  The 
+RTM account credentials will still be stored in `$HOME/.rtm.json`.
 
 ### Custom Aliases:
 
@@ -14,11 +15,11 @@ and can provide pre-defined arguments.  This can be used to create a meta-comman
 that uses one of the existing display commands (such as `ls`) and a pre-set
 filter string (using RTM's Advanced Search Syntax).
 
-The included `today` command is a meta-command added to the default configuration.
+The included `overdue` command is a meta-command added to the default configuration.
 
 To create your own meta command, add the `alias` property to your configuration file
 (located at `$HOME/.rtm.json` by default).  The example below creates the `overdue`
-command listing overdue tasks with the existing `lsp` command.
+command listing overdue tasks with the existing `lsd` command.
 
 ```json
 {
@@ -26,7 +27,7 @@ command listing overdue tasks with the existing `lsp` command.
     {
       "name": "overdue",
       "description": "Display all tasks that are overdue",
-      "command": "lsp",
+      "command": "lsd",
       "args": "dueBefore:today AND status:incomplete"
     }
   ]
@@ -66,11 +67,14 @@ The default configuration is as follows:
   },
   "aliases": [
     {
-      "name": "today",
-      "description": "Display prioritized tasks and tasks due or completed today",
-      "command": "lsp",
-      "args": "(not priority:none and status:incomplete) or completed:today or (due:today and status:incomplete)"
+      "name": "overdue",
+      "description": "Display all tasks that are overdue",
+      "command": "lsd",
+      "args": "dueBefore:today AND status:incomplete"
     }
+  ],
+  "plugins": [
+    "{{HOME}}/.rtm.plugins/"
   ]
 }
 ```

@@ -7,38 +7,6 @@ and the RTM configuration properties, the `$HOME/.rtm.config.json` file will
 be read and parsed in addition to the `$HOME/.rtm.json` file, if present.  The 
 RTM account credentials will still be stored in `$HOME/.rtm.json`.
 
-### Custom Aliases:
-
-Custom meta-commands can be added to your configuration file's `aliases` property.
-This property is a list of aliased commands that reference an existing command
-and can provide pre-defined arguments.  This can be used to create a meta-command
-that uses one of the existing display commands (such as `ls`) and a pre-set
-filter string (using RTM's Advanced Search Syntax).
-
-The included `overdue` command is a meta-command added to the default configuration.
-
-To create your own meta command, add the `alias` property to your configuration file
-(located at `$HOME/.rtm.json` by default).  The example below creates the `overdue`
-command listing overdue tasks with the existing `lsd` command.
-
-```json
-{
-  "aliases": [
-    {
-      "name": "overdue",
-      "description": "Display all tasks that are overdue",
-      "command": "lsd",
-      "args": "dueBefore:today AND status:incomplete"
-    }
-  ]
-}
-```
-
-The `name` property gives the command name, `description` is the command description
-given in the help output, `command` is the existing command to map the new one to, and
-`args` provide the arguments (such as the filter string) to the command.
-
-
 ### Default
 
 The default configuration is as follows:
@@ -78,6 +46,37 @@ The default configuration is as follows:
   ]
 }
 ```
+
+### Custom Aliases:
+
+Custom meta-commands can be added to your configuration file's `aliases` property.
+This property is a list of aliased commands that reference an existing command
+and can provide pre-defined arguments.  This can be used to create a meta-command
+that uses one of the existing display commands (such as `ls`) and a pre-set
+filter string (using RTM's Advanced Search Syntax).
+
+The included `overdue` command is a meta-command added to the default configuration.
+
+To create your own meta command, add the `alias` property to your configuration file
+(located at `$HOME/.rtm.json` by default).  The example below creates the `overdue`
+command listing overdue tasks with the existing `lsd` command.
+
+```json
+{
+  "aliases": [
+    {
+      "name": "overdue",
+      "description": "Display all tasks that are overdue",
+      "command": "lsd",
+      "args": "dueBefore:today AND status:incomplete"
+    }
+  ]
+}
+```
+
+The `name` property gives the command name, `description` is the command description
+given in the help output, `command` is the existing command to map the new one to, and
+`args` provide the arguments (such as the filter string) to the command.
 
 
 ### Properties

@@ -1,6 +1,16 @@
+## Usage
+
+For more detailed usage information, refer to the:
+
+- [**Command Reference**](./Command-Reference) - Full usage information on all built-in commands
+
+- [**Configuration Reference**](./Configuration-Reference) - Full information on customization and configuration
+
+
 ## Installing Plugins
 
 ...
+
 
 ## Creating Commands
 
@@ -16,7 +26,11 @@ commands.  By packaging your command as a Node module, users can easily install 
 
 - If you don't plan on distributing your command, the easiest way to add a plugin is as a single JavaScript file in the default plugin directory (`~/.rtm.plugins/`) or referenced in the `plugins` directive of your configuration file.
 
+
 ### Command Documentation
 
 - [**Command Structure**](./Command-Structure) - documentation on the structure of a command
+
+- [**Utility Functions**](./Utility-Functions) - documentation on the available utility functions provided by the `rtm-cli` module
+
 - [**Plugin Example**](https://github.com/dwaring87/rtm-cli-plugin-example) - An example plugin containing two commands and packaged as a Node module.

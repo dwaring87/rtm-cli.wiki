@@ -1,3 +1,5 @@
+### [Project Wiki](./)
+
 ### Usage
 - [Commands](./Command-Reference)
 - [Configuration](./Configuration-Reference)

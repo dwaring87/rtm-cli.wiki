@@ -6,7 +6,7 @@ packages that export RTM CLI commands.
 
 Additional locations for plugins can be added to the `plugins` property in the 
 configuration file (See the description for `plugins` in the configuration property 
-table in the [Configuration Reference](./Configuration-Reference).  This property 
+table in the [Configuration Reference](./Configuration-Reference)).  This property 
 can contain individual plugin locations or additional directories that contain 
 multiple plugins.
 

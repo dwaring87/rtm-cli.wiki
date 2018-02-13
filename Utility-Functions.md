@@ -70,10 +70,3 @@ Question 2: Answer 2B
 Question 1:
 [ [ 'Answer 1A', 'Answer 2A' ], [ 'Answer 1B', 'Answer 2B' ] ]
 ```
-
-## RTM API
-
-Internally, RTM CLI uses the [rtm-api](https://github.com/dwaring87/rtm-api) package for making 
-and handling API requests to the RTM API Server.
-
-See the full [RTM API Documentation](https://dwaring87.github.io/rtm-api/) for more information.

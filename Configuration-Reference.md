@@ -12,7 +12,7 @@ but can be changed using the `--config <file>` option.
 > **NOTE:** If the `--config` flag is used to provide a configuration file, only that 
 > configuration file will be used.
 
-### Default
+### Default Properties
 
 The default configuration is as follows:
 
@@ -52,7 +52,7 @@ The default configuration is as follows:
 }
 ```
 
-### Custom Aliases:
+### Custom Aliases
 
 Custom meta-commands can be added to your configuration file's `aliases` property.
 This property is a list of aliased commands that reference an existing command
@@ -84,7 +84,7 @@ given in the help output, `command` is the existing command to map the new one t
 `args` provide the arguments (such as the filter string) to the command.
 
 
-### Properties
+### Property Definitions
 
 The following is a list of all configuration properties, their descriptions, and default values.
 

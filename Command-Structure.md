@@ -1,12 +1,13 @@
-All built-in `rtm-cli` commands are automatically parsed from the files in the `/src/cmd/` directory in the source code. 
+All built-in RTM CLI commands are automatically parsed from the files in the `/src/cmd/` directory in the source code, where each file corresponds to a single command. 
 
-Additionally, commands can be added to `rtm-cli` as a plugin.  A plugin can be as simple as a single JavaScript file or a full Node module that exports multiple commands.
+Additionally, commands can be added to RTM CLI as a plugin.  A plugin can be as simple as a single JavaScript file or a full Node module that exports multiple commands.  See the [example RTM CLI plugin](https://github.com/dwaring87/rtm-cli-plugin-example) for an example plugin that provides two commands.
 
-Each command corresponds to a single JavaScript file that exports a number of properties that are used to build the command.
+Each command is an Object that has a number of properties describing the command.
 
-## Required Module Exports
 
-At a minimum, the file must export the following properties:
+## Required Properties
+
+At a minimum, the command must contain the following properties:
 
 
 | Property | Type | Description |
@@ -64,7 +65,7 @@ This is the function that is called when the command is executed.  It will be gi
 - **env** - the Commander environment, which contains additional command and argument information
 
 
-## Optional Module Exports
+## Optional Properties
 
 Additional properties can be exported as well:
 

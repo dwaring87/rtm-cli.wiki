@@ -1,11 +1,16 @@
 RTM CLI has a number of properties that can be configured using a separate JSON
 configuration file.  The default user configuration file is located at `$HOME/.rtm.json`
-but can be changed using the `--config` option.
+but can be changed using the `--config <file>` option.
 
-For convenience, if you want to separate the storage of your account credentials
-and the RTM configuration properties, the `$HOME/.rtm.config.json` file will
-be read and parsed in addition to the `$HOME/.rtm.json` file, if present.  The 
-RTM account credentials will still be stored in `$HOME/.rtm.json`.
+> For convenience, if you want to separate the storage of your account credentials and 
+> the RTM CLI configuration properties, the `$HOME/.rtm.config.json` file, if present, 
+> will be read and parsed in addition to the `$HOME/.rtm.json` file.  
+>
+> The RTM account credentials will still be stored in `$HOME/.rtm.json`.  You can put 
+> your configuration properties in `$HOME/.rtm.config.json`.
+>
+> **NOTE:** If the `--config` flag is used to provide a configuration file, only that 
+> configuration file will be used.
 
 ### Default
 
@@ -53,22 +58,22 @@ Custom meta-commands can be added to your configuration file's `aliases` propert
 This property is a list of aliased commands that reference an existing command
 and can provide pre-defined arguments.  This can be used to create a meta-command
 that uses one of the existing display commands (such as `ls`) and a pre-set
-filter string (using RTM's Advanced Search Syntax).
+filter string (using [RTM's Advanced Search Syntax](https://www.rememberthemilk.com/help/?ctx=basics.search.advanced)).
 
 The included `overdue` command is a meta-command added to the default configuration.
 
-To create your own meta command, add the `alias` property to your configuration file
-(located at `$HOME/.rtm.json` by default).  The example below creates the `overdue`
-command listing overdue tasks with the existing `lsd` command.
+To create your own meta command, add the `aliases` property to your configuration file
+(located at `$HOME/.rtm.json` by default).  The example below creates the `important`
+command listing incomplete tasks with a priority of 1, using the existing `ls` command.
 
 ```json
 {
   "aliases": [
     {
-      "name": "overdue",
-      "description": "Display all tasks that are overdue",
-      "command": "lsd",
-      "args": "dueBefore:today AND status:incomplete"
+      "name": "important",
+      "description": "Display incomplete tasks with a priority of 1",
+      "command": "ls",
+      "args": "priority:1 AND status:incomplete"
     }
   ]
 }

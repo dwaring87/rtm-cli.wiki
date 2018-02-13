@@ -3,6 +3,7 @@
 ### Usage
 - [Commands](./Command-Reference)
 - [Configuration](./Configuration-Reference)
+- [Plugins](./Plugin-Reference)
 
 ### Creating Commands
 

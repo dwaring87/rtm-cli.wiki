@@ -352,7 +352,19 @@ The following is a list of all configuration properties, their descriptions, and
           <td>Options and arguments to pass to the specified command.</td>
           <td>(not priority:none and status:incomplete) or completed:today or (dueBefore:tomorrow and status:incomplete)</td>
         </tr>
-      <table>
+      </table>
     </td>
+  </tr>
+  <tr>
+    <td><code>plugins</code></td>
+    <td><code>string[]</code></td>
+    <td>This property provides a list of locations for command plugins. The default location is the <code>.rtm.plugins/</code> directory in the User's Home directory.  Values added to this list can include:
+      <ul>
+        <li><strong>Node Module Name</strong> - such as a globally installed module that can be loaded via <code>require({name})</code>.</li>
+        <li><strong>A Plugin File or Directory</strong> - the absolute file path to a single JavaScript file that exports a RTM CLI command <em>or</em> the absolute file path to a directory representing a locally installed Node module that exports a RTM CLI command(s).</li>
+        <li><strong>Directory</strong> - the absolute file path to a directory containing plugins (files or module directories)</li>
+      </ul>
+    </td>
+    <td><code>["{{HOME}}/.rtm.plugins/"]</code></td>
   </tr>
 </table>

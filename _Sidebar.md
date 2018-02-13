@@ -1,10 +1,10 @@
 ### [Project Wiki](./)
 
-### [Usage](./#usage)
+### Usage
 - [Commands](./Command-Reference)
 - [Configuration](./Configuration-Reference)
 
-### [Creating Commands](./#creating-commands)
+### Creating Commands
 
 - [Command Structure](./Command-Structure)
 - [Utility Functions](./Utility-Functions)

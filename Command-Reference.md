@@ -153,6 +153,26 @@ Examples:
 ```
 
 
+
+### Archive a List: `archiveList`, `arl`
+
+`archiveList` `[name]`
+
+This command will archive the List matching the provided `name` from the User's
+account.  Any tasks remaining in the List will be archived with the List.
+
+**Note:** This command will fail if there is more than one List matching the
+provided list name.
+
+If no list name is provided, a prompt allowing for multiple list names to be
+entered will be displayed.  Enter a blank line to finish adding list names.
+
+Example:
+```
+> arhiveList Bills
+```
+
+
 ### Complete a Task: `comp`, `x`
 
 `comp` `[indices...]`

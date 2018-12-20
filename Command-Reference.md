@@ -356,11 +356,19 @@ Example:
 
 ### Weekly Planner: `planner`
 
-`planner` `[--start <sun, mon, today>]` `[filter]`
+`planner` `[--start <sun, mon, today>]` `[--width <cols>]` `[filter]`
 
-This command will display this week's Tasks in a weekly planner table.  The `--start`
-option can be one of: `sun`, `mon`, or `today` and will set the first day
-of the planner.  An optional `filter` can be used to filter the displayed tasks.
+This command will display this week's Tasks in a weekly planner table.  
+
+The `--start` option can be one of: `sun`, `mon`, or `today` and will set the 
+first day of the planner.  
+
+The `--width` option can be used to set the maximum width of the displayed 
+planner.  This can be used when a TTY device is not being used and the 
+display width cannot be calculated (ie when running the command via `cron`).
+
+An optional `filter` can be used to filter the displayed tasks.
+
 Any incomplete tasks with a due date before the start of the planner and tasks
 without a set due date will be displayed below the planner.
 

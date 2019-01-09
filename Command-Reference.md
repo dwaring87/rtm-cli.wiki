@@ -488,6 +488,24 @@ specific task to an index number.  This is helpful when many tasks have
 been deleted and the task indices are getting large.
 
 
+### Set Task URL: `setUrl, su`
+
+`setUrl` `[index]` `[url]`
+
+This command will set the URL of the specified task.  Tasks are referenced by index
+number, which are displayed when listing tasks.  When a task has a URL set, a `+` will 
+be displayed after the task name in the output of the various listing functions (`ls`, etc).
+
+If no arguments are provided, a prompt allowing for multiple task and URLs is displayed.  
+Enter a blank line to finish adding tasks/URLs.
+
+Examples:
+```
+> setUrl 15 www.google.com
+> setUrl 14 https://www.yahoo.com
+```
+
+
 ### Display all Tags: `tags`, `t`
 
 This command will display all tag names associated with the User's tasks.  Next
@@ -506,6 +524,23 @@ Examples:
 ```
 > uncomp 1
 > uncomp 15 8
+```
+
+
+### Display Task URL: `url`
+
+`url` `[--open]` `[indices...]`
+
+This command will display the URLs of the specified tasks.  Tasks are referenced by 
+index numbers, which are displayed when listing tasks.  Multiple task indices can be 
+provided as arguments to this command.
+
+If the `--open` flag is provided, the URLs will be opened in your default browser.
+
+Examples:
+```
+> url 14
+> url --open 14 15
 ```
 
 

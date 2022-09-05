@@ -38,6 +38,7 @@ The default configuration is as follows:
     "tags": "magenta",
     "due": "green"
   },
+  "iconType": "text",
   "aliases": [
     {
       "name": "overdue",
@@ -309,6 +310,16 @@ The following is a list of all configuration properties, their descriptions, and
         </tr>
       </table>
     </td>
+  </tr>
+  <tr>
+    <td><code>iconType</code></td>
+    <td><code>string</code></td>
+    <td>
+       <p><strong>Icon Type</strong></p>
+       <p>Define how to display note and url indicators.  The value can be either <code>text</code> to use plain text symbols or <code>emoji</code> to display emoji icons.</p>
+    </td>
+    <td><code>text</code></td>
+  </tr>
   </tr>
   <tr>
     <td><code>aliases</code></td>
